@@ -1,0 +1,49 @@
+/* التنسيقات العامة */
+* { 
+    font-family: 'Inter', system-ui, -apple-system, sans-serif; 
+}
+
+body { 
+    background: linear-gradient(145deg, #f8fafc 0%, #eef2f6 100%); 
+    min-height: 100vh; 
+}
+
+/* تحسينات الإدخال والأنيميشن */
+input:focus {
+    outline: none;
+    ring: none;
+}
+
+.btn-press:active { 
+    transform: scale(0.97); 
+}
+
+/* أنيميشن ظهور النتائج */
+@keyframes fadeSlideUp {
+    0% { opacity: 0; transform: translateY(16px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-result {
+    animation: fadeSlideUp 0.28s ease forwards;
+}
+
+/* دعم اللغة العربية */
+.rtl {
+    direction: rtl;
+}
+
+/* تخصيص السكرول بار */
+::-webkit-scrollbar { 
+    width: 6px; 
+}
+
+::-webkit-scrollbar-track { 
+    background: #e2e8f0; 
+    border-radius: 10px; 
+}
+
+::-webkit-scrollbar-thumb { 
+    background: #cbd5e1; 
+    border-radius: 10px; 
+}
